@@ -1,1 +1,1 @@
-Welcome to the hacktech-2016 wiki!
+Welcome to the proof-builder wiki!
